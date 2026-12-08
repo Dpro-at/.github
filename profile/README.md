@@ -4,10 +4,11 @@
 
 # Dpro GmbH
 
-### Software for people. Tools for AI agents.
+### Custom software. AI agents. IoT.
 
-We build custom software for businesses and tools for people working with AI.<br>
-From local workspaces and phone assistants to developer tools and 3D worlds.<br>
+We build custom software, AI agents and agentic systems for businesses.<br>
+Through <b>forward-deployed engineering (FDE)</b>, we work alongside your team to understand workflows, integrate systems and deploy solutions.<br>
+Our IoT solutions connect devices and automate work, with or without AI agents.<br>
 **Built in Vienna, Austria.**
 
 <p>
@@ -158,11 +159,11 @@ Follow the [Store contribution guide](https://github.com/Dpro-at/girru-store/blo
 
 ## Work with Dpro
 
-We help businesses turn ideas into working software — from planning and design to deployment and ongoing maintenance.
+We work alongside your team, from understanding your business and designing the solution to integration, deployment and ongoing maintenance. Our forward-deployed engineering approach connects software, AI agents and devices to the way your business actually works.
 
-| AI & automation | Product engineering | Connected systems |
+| AI & agentic systems | Software & deployment | IoT & connected systems |
 | :--- | :--- | :--- |
-| Agents, workflows and MCP integrations | Web, mobile and SaaS applications | Business APIs, connected devices and IoT |
+| AI agents, agentic workflows and MCP integrations | Custom web, mobile and SaaS applications, with forward-deployed engineering | Connected devices, business APIs and automation — with or without AI agents |
 
 **[Tell us about your project →](https://dpro.at/en/contact/)** · [office@dpro.at](mailto:office@dpro.at)
 
