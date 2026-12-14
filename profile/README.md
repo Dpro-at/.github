@@ -34,7 +34,7 @@ Workspaces and assistants that bring AI into everyday work.
     <td width="50%" valign="top">
       <p align="center"><a href="https://github.com/Dpro-at/Girru"><img src="https://raw.githubusercontent.com/Dpro-at/Girru/main/docs/images/readme/network-cover.jpg" alt="Girru cover: people, computers and AI agents connected in one workspace." width="340"></a></p>
       <sub>AI WORKSPACE</sub>
-      <h3><a href="https://github.com/Dpro-at/Girru">Girru — Agent OS</a> <a href="https://github.com/Dpro-at/Girru/stargazers"><img src="https://img.shields.io/github/stars/Dpro-at/Girru?style=social" alt="Girru GitHub stars"></a></h3>
+      <h3><a href="https://github.com/Dpro-at/Girru">Girru</a> Bot <a href="https://github.com/Dpro-at/Girru/stargazers"><img src="https://img.shields.io/github/stars/Dpro-at/Girru?style=social" alt="Girru GitHub stars"></a></h3>
       <p>A local-first workspace for AI agents, shared memory, conversations, tasks and tools.</p>
       <p><sub>Desktop · Local-first</sub></p>
       <p><a href="https://github.com/Dpro-at/Girru/forks"><img src="https://img.shields.io/github/forks/Dpro-at/Girru?style=flat-square&amp;label=forks&amp;color=6D28D9&amp;labelColor=25123B" alt="Girru forks"></a> <a href="https://github.com/Dpro-at/Girru/commits"><img src="https://img.shields.io/github/last-commit/Dpro-at/Girru?style=flat-square&amp;label=updated&amp;color=6D28D9&amp;labelColor=25123B" alt="Girru latest commit"></a></p>
