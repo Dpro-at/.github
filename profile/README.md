@@ -19,6 +19,8 @@ Our IoT solutions connect devices and automate work, with or without AI agents.<
 
 [Explore projects](#featured-projects) · [Build with Girru](#build-with-girru) · [Work with Dpro](#work-with-dpro) · [Website](https://dpro.at/en/)
 
+**Join the Girru community** · [Discord](https://discord.gg/mx8eY8mAuV) · [Facebook group](https://www.facebook.com/groups/girru)
+
 <sub>Organisation stats cover Dpro-at. Each project shows its own repository’s stars and activity.</sub>
 
 </div>
@@ -39,6 +41,7 @@ Workspaces and assistants that bring AI into everyday work.
       <p><sub>Desktop · Local-first</sub></p>
       <p><a href="https://github.com/Dpro-at/Girru/forks"><img src="https://img.shields.io/github/forks/Dpro-at/Girru?style=flat-square&amp;label=forks&amp;color=6D28D9&amp;labelColor=25123B" alt="Girru forks"></a> <a href="https://github.com/Dpro-at/Girru/commits"><img src="https://img.shields.io/github/last-commit/Dpro-at/Girru?style=flat-square&amp;label=updated&amp;color=6D28D9&amp;labelColor=25123B" alt="Girru latest commit"></a></p>
       <p><a href="https://girru.dev/"><b>Get Girru →</b></a> · <a href="https://github.com/Dpro-at/Girru/blob/main/SCREENSHOTS.md">Screenshots</a> · <a href="https://github.com/Dpro-at/Girru">GitHub</a></p>
+      <p>Join us on <a href="https://discord.gg/mx8eY8mAuV">Discord</a> or in our <a href="https://www.facebook.com/groups/girru">Facebook group</a>.</p>
     </td>
     <td width="50%" valign="top">
       <p align="center"><a href="https://github.com/Dpro-at/Tel-Agent"><img src="https://raw.githubusercontent.com/Dpro-at/Tel-Agent/main/logo.png" alt="Official Tel-Agent dove logo." width="257"></a></p>
